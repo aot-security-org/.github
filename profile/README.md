@@ -57,5 +57,5 @@ Connect With Us
 - GitHub Discussions: Share ideas, ask questions, and collaborate with maintainers.
 - Website / Portal: aot-security.org (replace with your official domain)
 - Community Chat: Join our Discord / Slack / Matrix server (add your preferred platform)
-- Contact: security@aot-security.org (replace with your official contact email)
+- Contact: aot-security.org (replace with your official contact email)
 Built by defenders, for defenders.
