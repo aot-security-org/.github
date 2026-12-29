@@ -1,12 +1,3 @@
-<p align="center">
-  <a href="https://librechat.ai">
-    <img src="client/public/assets/logo.svg" height="256">
-  </a>
-  <h1 align="center">
-    <a href="https://librechat.ai">LibreChat</a>
-  </h1>
-</p>
-
 
 ![Offensive Security](https://img.shields.io/badge/Offensive-Security-1e2330?style=for-the-badge&logo=kalilinux&logoColor=white)
 ---
